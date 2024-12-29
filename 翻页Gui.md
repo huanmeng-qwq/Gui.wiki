@@ -25,7 +25,7 @@ List<ItemStack> items = IntStream.range(1, 64)
 ArrayList<Button> allButtons = new ArrayList<>(Button.ofItemStacks(items));
 PageArea pageArea = page.pageArea(new PageArea().elementsPerPage(27).items(allButtons));
 pageArea.pageSetting(PageSettings.normal(page, pageArea));
-PageArea pageArea2 = page.pageArea(new PageArea().elementsPerPage(10).slots(Slots.range(29, 34)).items(allButtons));
+PageArea pageArea2 = page.pageArea(new PageArea().elementsPerPage(5).slots(Slots.range(29, 34)).items(allButtons));
 Button pre = Button.of(player ->
         new ItemBuilder(Material.ARROW, "§a上一页2").build()
 );
