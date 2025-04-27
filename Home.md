@@ -1,1 +1,1 @@
-Welcome to the Gui wiki!
+[DeepWiki](https://deepwiki.com/huanmeng-qwq/Gui)
